@@ -1,9 +1,9 @@
 const readline = require('readline-sync');
 
-const onekilo = 1.60934;
+const mile = +readline.question('Enter miles: ');
 
-const mile = Number(readline.question('Enter miles: '));
+const ONE_KILO = 1.60934;
 
-const milToKilo = mile * onekilo
+const milToKilo = mile * ONE_KILO
 
 console.log('\n'+ mile + ' miles is equal to ' + milToKilo + ' kilometers')
