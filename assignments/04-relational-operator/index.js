@@ -1,10 +1,9 @@
 const readline = require('readline-sync');
 
-const firstNum = Number(readline.question('Enter first number:'));
-const secondNum = Number(readline.question('Enter second number:'));
+const firstNum = +readline.question('Enter first number:');
+const secondNum = +readline.question('Enter second number:');
+const answer = +readline.question(`What is ${firstNum} + ${secondNum} ? `)
 
 const sum = firstNum + secondNum
 
-console.log('what is ' + firstNum + ' + ' + secondNum + '? ' + sum)
-
-console.log(firstNum + ' + ' + secondNum + ' = ' + sum + ' is ' + ' ' + (sum===firstNum + secondNum) )
+console.log(`${firstNum} + ${secondNum} = ${answer} is ${answer === sum} `)
