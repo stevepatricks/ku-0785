@@ -7,4 +7,4 @@ const SECONDS_IN_MINUTE = 60
 const minutes = Math.floor(seconds / SECONDS_IN_MINUTE);
 const remainingSeconds = seconds % SECONDS_IN_MINUTE;
 
-console.log('\n' + seconds + ' seconds is ' + minutes + ' minutes and ' + remainingSeconds +' seconds ')
+console.log(`\n${seconds} seconds is ${minutes} minutes and ${remainingSeconds} seconds`)

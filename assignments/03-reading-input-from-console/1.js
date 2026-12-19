@@ -6,4 +6,4 @@ const number3 = +readline.question('Enter third number:');
 
 const average = (number1 + number2 + number3)/3
 
-console.log('\nthe average of ' + number1 + ', ' + number2 + ', ' + number3 + ' is ' + average)
+console.log(`\nThe average of ${number1}, ${number2}, ${number3} is average`)
